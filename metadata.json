@@ -1,0 +1,7 @@
+{
+  "name": "FINAL APP 1  PHOTOBOOTH V2  2.4.5",
+  "description": "perbaikan keseluruhan",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
